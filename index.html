@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#67c5bb">
+<meta name="description" content="Juegos cortitos para aprender jugando: palabras, números, lógica y memoria.">
+<title>La isla de los descubrimientos</title>
+<style>
+:root{--ink:#173b45;--muted:#527078;--teal:#58bdb2;--cream:#fffaf0;--yellow:#ffcf5b;--pink:#ff8c9b;--blue:#78bdf0;--green:#75cf9b;--purple:#a794ed;--shadow:0 12px 28px #244d5020}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(180deg,#d7f5f0 0,#effbf5 40%,#fff8e8 100%);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);font-size:17px}button,select{font:inherit}button{touch-action:manipulation;cursor:pointer;border:0}.wrap{max-width:1040px;margin:auto;padding:18px 18px 86px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px}.mascot{font-size:48px;filter:drop-shadow(0 4px 1px #173b4522)}h1{font-size:clamp(22px,5vw,34px);margin:0;line-height:1.08}.sub{color:var(--muted);margin:5px 0 0}.topright{display:flex;align-items:center;gap:8px}.pill{background:#fff;border-radius:999px;padding:9px 13px;box-shadow:var(--shadow);font-weight:800}.smallbtn,.select{min-height:46px;border-radius:15px;background:#fff;color:var(--ink);padding:9px 12px;box-shadow:var(--shadow)}.hero{margin:18px 0 16px;padding:18px 20px;border-radius:25px;background:linear-gradient(120deg,#fff4d4,#fff);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:space-between;gap:12px}.hero h2{margin:0 0 5px;font-size:clamp(20px,4vw,26px)}.hero p{margin:0;color:var(--muted)}.hero .island{font-size:52px}.section-title{display:flex;align-items:baseline;justify-content:space-between;margin:20px 2px 10px}.section-title h2{font-size:21px;margin:0}.section-title span{color:var(--muted);font-size:14px}.islands{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.island-card{min-height:145px;border-radius:23px;padding:14px 12px;text-align:left;color:var(--ink);box-shadow:var(--shadow);transition:transform .12s}.island-card:active,.answer:active,.action:active{transform:scale(.97)}.island-card .emoji{display:block;font-size:37px;margin-bottom:7px}.island-card strong{display:block;font-size:17px}.island-card small{color:#325b61;display:block;margin-top:4px;font-size:14px}.words{background:#ffdce2}.numbers{background:#d9f2ff}.logic{background:#e7e0ff}.memory{background:#dcf5df}.progress{margin-top:17px;background:#fff;border-radius:20px;padding:14px 16px;box-shadow:var(--shadow)}.progressline{display:flex;justify-content:space-between;gap:8px;font-weight:700}.bar{height:13px;border-radius:99px;background:#eaf0ed;margin-top:9px;overflow:hidden}.bar>i{height:100%;display:block;width:0;background:linear-gradient(90deg,#68cbb7,#ffcf5b);border-radius:99px;transition:width .3s}.game{display:none;margin-top:16px;background:#fff;border-radius:26px;padding:clamp(16px,4vw,28px);box-shadow:var(--shadow);text-align:center}.game.active{display:block}.gamehead{display:flex;justify-content:space-between;align-items:center;gap:10px}.back{background:#edf7f3;border-radius:14px;padding:10px 13px;min-height:44px;color:var(--ink);font-weight:750}.badge{font-weight:800;background:#fff4d4;border-radius:99px;padding:9px 12px}.round{color:var(--muted);font-weight:700}.prompt{font-size:clamp(22px,5vw,31px);margin:20px 0 8px}.hint{min-height:28px;color:var(--muted);margin:6px 0 14px}.visual{font-size:clamp(48px,12vw,82px);line-height:1.15;margin:8px 0}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:600px;margin:12px auto}.answer{min-height:68px;border-radius:19px;background:#eff8f5;color:var(--ink);font-size:clamp(21px,5vw,29px);font-weight:850;padding:10px;border:3px solid transparent}.answer:hover{border-color:#8ed8c9}.answer:focus-visible,button:focus-visible,select:focus-visible{outline:4px solid #345fdd;outline-offset:2px}.feedback{font-size:19px;font-weight:800;min-height:30px;margin:8px}.feedback.good{color:#218454}.feedback.try{color:#925a14}.action{min-height:52px;padding:12px 20px;border-radius:17px;background:var(--teal);color:#083c3b;font-weight:850;box-shadow:0 5px 0 #319c91}.action:disabled{opacity:.5;cursor:default}.memorygrid{display:grid;grid-template-columns:repeat(4,minmax(52px,100px));justify-content:center;gap:9px;margin:18px auto}.tile{aspect-ratio:1;border-radius:17px;background:#dff2ef;font-size:32px;font-weight:800;color:var(--ink);box-shadow:inset 0 -4px #c7e5de;min-width:0}.tile.open{background:#fff1c9}.tile.matched{background:#dbf5df}.done{padding:12px}.done .big{font-size:60px}.footer-note{text-align:center;color:var(--muted);font-size:14px;margin:20px 0 0}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:680px){.wrap{padding:12px 13px 86px}.islands{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.island-card{min-height:130px}.top{align-items:flex-start}.topright{flex-direction:column;align-items:flex-end}.hero{padding:15px}.hero .island{font-size:42px}.answers{gap:9px}.answer{min-height:64px}.game{border-radius:22px}.memorygrid{gap:7px}.tile{font-size:28px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="top">
+  <div class="brand"><div class="mascot" aria-hidden="true">🦊</div><div><h1>La isla de los descubrimientos</h1><p class="sub">¡Jugamos, pensamos y aprendemos!</p></div></div>
+  <div class="topright"><div class="pill" aria-live="polite">⭐ <span id="stars">0</span></div><label class="sr" for="age">Elige edad</label><select id="age" class="select" aria-label="Elige una edad"><option value="young">4–5 años</option><option value="older">6–8 años</option></select></div>
+</header>
+<section class="hero"><div><h2 id="hello">¿A qué aventura vamos?</h2><p>Toca una isla y empieza a jugar. ¡Tú puedes!</p></div><div class="island" aria-hidden="true">🏝️</div></section>
+<section id="home">
+  <div class="section-title"><h2>Elige tu isla</h2><span>Retos cortitos y divertidos</span></div>
+  <div class="islands">
+   <button class="island-card words" data-game="words"><span class="emoji">🔤</span><strong>Palabras</strong><small>Vocales y sonidos</small></button>
+   <button class="island-card numbers" data-game="numbers"><span class="emoji">🍎</span><strong>Números</strong><small>Contar y sumar</small></button>
+   <button class="island-card logic" data-game="logic"><span class="emoji">🧩</span><strong>Lógica</strong><small>¿Qué sigue?</small></button>
+   <button class="island-card memory" data-game="memory"><span class="emoji">🧠</span><strong>Memoria</strong><small>Encuentra parejas</small></button>
+  </div>
+  <div class="progress"><div class="progressline"><span>Tu colección de estrellas</span><span id="starText">¡Cada intento cuenta!</span></div><div class="bar" role="progressbar" aria-label="Progreso de estrellas" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><i id="bar"></i></div></div>
+</section>
+<section class="game" id="game" aria-live="polite">
+ <div class="gamehead"><button class="back" id="back">← Mapa</button><span class="round" id="round">Reto 1</span><span class="badge">⭐ <span id="gameStars">0</span></span></div>
+ <div id="play"></div>
+</section>
+<p class="footer-note">No hay reloj ni respuestas malas: siempre puedes probar otra vez 💛</p>
+</main>
+<script>
+(()=>{
+ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+ const STORAGE='isla-descubrimientos-v1';
+ let stars=0, age='young', current='', index=0, correct=0, tries=0, pairState=null, canPick=true;
+ try{const saved=JSON.parse(localStorage.getItem(STORAGE)||'{}');stars=Number(saved.stars)||0;age=saved.age==='older'?'older':'young'}catch(e){}
+ $('#age').value=age; drawStars();
+ const questionSets={
+  words:{young:[
+   {visual:'🍇',prompt:'Uva empieza con…',answer:'U',choices:['A','E','U','O'],hint:'Di “u-u-uva”. ¿Qué vocal escuchas al principio?'},
+   {visual:'🐘',prompt:'Elefante empieza con…',answer:'E',choices:['E','I','A','U'],hint:'Escucha despacito: e-le-fan-te.'},
+   {visual:'🌞',prompt:'Sol empieza con…',answer:'S',choices:['M','S','L','P'],hint:'Sssol. ¿Qué sonido hace la serpiente?'},
+   {visual:'🦋',prompt:'Mariposa empieza con…',answer:'M',choices:['P','L','M','S'],hint:'Mmm-mariposa. Busca su primer sonido.'},
+   {visual:'🧀',prompt:'¿Qué vocal escuchas en “queso”?',answer:'E',choices:['A','E','O','U'],hint:'Que-so. La vocal suena en la primera sílaba.'}
+  ],older:[
+   {visual:'🐱',prompt:'Gato empieza con…',answer:'G',choices:['G','C','T','P'],hint:'Escucha: gggato. ¿Cuál letra hace ese sonido?'},
+   {visual:'🌙',prompt:'Luna rima con…',answer:'CUNA',choices:['MESA','CUNA','SOL','PATO'],hint:'Busca una palabra que termine como lu-na.'},
+   {visual:'🚂',prompt:'¿Cuántas sílabas tiene “mariposa”?',answer:'4',choices:['2','3','4','5'],hint:'Da palmadas: ma-ri-po-sa.'},
+   {visual:'🍋',prompt:'Limón empieza con…',answer:'L',choices:['N','L','M','R'],hint:'Llll-limón. ¿Qué letra representa ese sonido?'},
+   {visual:'🐸',prompt:'¿Qué palabra comienza como “rana”?',answer:'RÍO',choices:['RÍO','GATO','LUNA','CASA'],hint:'Las dos palabras deben empezar con el mismo sonido.'}
+  ]},
+  numbers:{young:[
+   {visual:'🍎 🍎 🍎',prompt:'¿Cuántas manzanas hay?',answer:'3',choices:['2','3','4','5'],hint:'Cuenta tocando cada manzana una vez.'},
+   {visual:'🐟 🐟',prompt:'Hay 2 peces. Llega 1 más. ¿Cuántos hay?',answer:'3',choices:['2','3','4','1'],hint:'Cuenta: uno, dos… y uno más.'},
+   {visual:'⭐ ⭐ ⭐ ⭐',prompt:'¿Cuántas estrellas ves?',answer:'4',choices:['3','4','5','2'],hint:'Señala cada estrella mientras cuentas.'},
+   {visual:'🐥 🐥 🐥',prompt:'¿Qué número muestra esta cantidad?',answer:'3',choices:['1','2','3','4'],hint:'Cuenta los pollitos en voz alta.'},
+   {visual:'🍐 🍐 🍐 🍐 🍐',prompt:'¿Cuántas peras hay?',answer:'5',choices:['4','3','5','6'],hint:'Cuenta una por una, ¡sin apuro!'}
+  ],older:[
+   {visual:'🍓 🍓 🍓',prompt:'3 + 2 = ¿?',answer:'5',choices:['4','5','6','3'],hint:'Empieza en 3 y cuenta dos más.'},
+   {visual:'🐞 🐞 🐞 🐞 🐞',prompt:'Había 5 bichitos. 2 se van. ¿Cuántos quedan?',answer:'3',choices:['2','3','4','5'],hint:'Tapa dos y cuenta los que quedan.'},
+   {visual:'🎈 🎈 🎈 🎈',prompt:'4 + 3 = ¿?',answer:'7',choices:['6','7','8','5'],hint:'Empieza en 4: cinco, seis, siete.'},
+   {visual:'🍪 🍪 🍪 🍪 🍪 🍪',prompt:'6 − 2 = ¿?',answer:'4',choices:['3','4','5','8'],hint:'Quita dos galletas de las seis.'},
+   {visual:'🐢 🐢 🐢 🐢 🐢 🐢 🐢',prompt:'¿Qué número representa esta cantidad?',answer:'7',choices:['6','8','7','5'],hint:'Cuenta cada tortuga una vez.'}
+  ]},
+  logic:{young:[
+   {visual:'🔴 🔵 🔴 🔵 ❓',prompt:'¿Qué color sigue?',answer:'🔴 Rojo',choices:['🔴 Rojo','🔵 Azul','🟡 Amarillo','🟢 Verde'],hint:'Mira el patrón: rojo, azul, rojo, azul…'},
+   {visual:'🐶 🐱 🐶 🐱 ❓',prompt:'¿Quién sigue?',answer:'🐶 Perro',choices:['🐶 Perro','🐱 Gato','🐰 Conejo','🐸 Rana'],hint:'Se repite perro, gato.'},
+   {visual:'🔺 🔵 🔺 🔵 ❓',prompt:'¿Qué figura sigue?',answer:'🔺 Triángulo',choices:['🔺 Triángulo','🔵 Círculo','🟦 Cuadrado','⭐ Estrella'],hint:'Una figura puntiaguda, luego un círculo.'},
+   {visual:'🌞 🌞 🌙 🌞 🌞 ❓',prompt:'¿Qué sigue?',answer:'🌙 Noche',choices:['🌙 Noche','🌞 Día','☁️ Nube','⭐ Estrella'],hint:'Dos soles y una luna. ¡Se repite!'},
+   {visual:'🍎 🍐 🍎 🍐 ❓',prompt:'¿Qué fruta sigue?',answer:'🍎 Manzana',choices:['🍎 Manzana','🍐 Pera','🍌 Plátano','🍇 Uva'],hint:'Manzana, pera, manzana, pera…'}
+  ],older:[
+   {visual:'🔵 🔵 🔴 🔵 🔵 🔴 ❓',prompt:'¿Qué color sigue?',answer:'🔵 Azul',choices:['🔵 Azul','🔴 Rojo','🟡 Amarillo','🟢 Verde'],hint:'Observa el grupo que se repite: dos azules y un rojo.'},
+   {visual:'2 · 4 · 6 · ❓',prompt:'¿Qué número sigue?',answer:'8',choices:['7','8','9','10'],hint:'Cada vez sumamos 2.'},
+   {visual:'🔺 🔵 🟦 🔺 🔵 ❓',prompt:'¿Qué figura falta?',answer:'🟦 Cuadrado',choices:['🔺 Triángulo','🔵 Círculo','🟦 Cuadrado','⭐ Estrella'],hint:'El patrón tiene tres figuras y vuelve a empezar.'},
+   {visual:'1 · 2 · 4 · 7 · ❓',prompt:'¿Qué número sigue?',answer:'11',choices:['9','10','11','12'],hint:'Mira cuánto aumenta: +1, +2, +3…'},
+   {visual:'🌱 → 🌿 → 🌳 → ❓',prompt:'¿Qué viene después?',answer:'🌳 Árbol grande',choices:['🌰 Semilla','🌱 Brote','🌳 Árbol grande','🍂 Hoja'],hint:'Piensa cómo crece una planta.'}
+  ]}
+ };
+ function drawStars(){ $('#stars').textContent=stars;$('#gameStars').textContent=stars;$('#bar').style.width=Math.min(100,stars/12*100)+'%';document.querySelector('[role=progressbar]').setAttribute('aria-valuenow',Math.min(12,stars));$('#starText').textContent=stars===0?'¡Cada intento cuenta!':stars<5?'¡Vas muy bien!':stars<12?'¡Qué gran exploradora!':'¡Isla completada!';try{localStorage.setItem(STORAGE,JSON.stringify({stars,age}))}catch(e){}}
+ $('#age').addEventListener('change',e=>{age=e.target.value;try{localStorage.setItem(STORAGE,JSON.stringify({stars,age}))}catch(e){}});
+ $$('.island-card').forEach(b=>b.addEventListener('click',()=>start(b.dataset.game)));
+ $('#back').addEventListener('click',home);
+ function start(type){current=type;index=0;correct=0;tries=0;$('#home').style.display='none';$('#game').classList.add('active');render()}
+ function home(){ $('#game').classList.remove('active');$('#home').style.display='block';$('#play').innerHTML='';current=''; }
+ function title(){return {words:'🔤 Isla de las palabras',numbers:'🍎 Isla de los números',logic:'🧩 Bosque lógico',memory:'🧠 Bahía de la memoria'}[current]}
+ function render(){ $('#round').textContent=current==='memory'?'Parejas':`Reto ${Math.min(index+1,5)} de 5`; if(current==='memory'){renderMemory();return} const list=questionSets[current][age],q=list[index%list.length];$('#play').innerHTML=`<h2 class="prompt">${title()}</h2><div class="visual" aria-label="Pista visual">${q.visual}</div><p class="prompt">${q.prompt}</p><p class="hint" id="hint">Elige una respuesta. ¡Puedes pedir una pista!</p><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="smallbtn" id="hintBtn">💡 Dame una pista</button> <button class="action" id="next" disabled>Continuar →</button>`;const box=$('#answers');shuffle(q.choices).forEach(choice=>{const b=document.createElement('button');b.className='answer';b.textContent=choice;b.addEventListener('click',()=>answer(choice,q,b));box.appendChild(b)});$('#hintBtn').addEventListener('click',()=>$('#hint').textContent=q.hint);$('#next').addEventListener('click',nextQuestion)}
+ function answer(choice,q,button){ if($('#next').disabled===false)return;tries++; if(choice===q.answer){correct++;stars++;drawStars();$('#feedback').textContent=tries===1?'¡Muy bien! ¡Ganaste una estrella! ⭐':'¡Lo lograste! ¡Tu esfuerzo vale una estrella! ⭐';$('#feedback').className='feedback good';$('#answers').querySelectorAll('button').forEach(b=>b.disabled=true);button.style.background='#d9f5df';$('#next').disabled=false;$('#next').textContent=index>=4?'Terminar aventura 🏝️':'Continuar →';}else{$('#feedback').textContent='¡Casi! Prueba otra vez o mira la pista 💛';$('#feedback').className='feedback try';button.disabled=true;button.style.opacity='.55'}}
+ function nextQuestion(){if(index>=4){finish();return}index++;tries=0;render()}
+ function finish(){ $('#round').textContent='¡Misión cumplida!';$('#play').innerHTML=`<div class="done"><div class="big">🎉</div><h2 class="prompt">¡${title().replace(/^\S+ /,'')} completada!</h2><p class="sub">Conseguiste ${correct} estrella${correct===1?'':'s'} en esta aventura. Cada intento te ayudó a aprender.</p><button class="action" id="again">Jugar otra vez</button> <button class="back" id="map">Volver al mapa</button></div>`;$('#again').addEventListener('click',()=>start(current));$('#map').addEventListener('click',home)}
+ function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+ function renderMemory(){pairState={deck:shuffle(['🐠','🐠','🌼','🌼','🐝','🐝','🍓','🍓']),open:[],matched:[],moves:0};paintMemory()}
+ function paintMemory(){const p=pairState;$('#play').innerHTML=`<h2 class="prompt">${title()}</h2><p class="sub">Toca dos tarjetas para encontrar las parejas. Recuerda dónde están 💛</p><div class="memorygrid" id="grid"></div><p id="memmsg" class="feedback" aria-live="polite">Parejas: ${p.matched.length/2} de 4</p><button class="smallbtn" id="resetMem">🔄 Mezclar tarjetas</button>`;p.deck.forEach((emoji,i)=>{const b=document.createElement('button');b.className='tile'+(p.open.includes(i)?' open':'')+(p.matched.includes(i)?' matched':'');b.setAttribute('aria-label',p.open.includes(i)||p.matched.includes(i)?'Tarjeta '+emoji:'Tarjeta oculta');b.textContent=p.open.includes(i)||p.matched.includes(i)?emoji:'❔';b.disabled=p.matched.includes(i)||!canPick;b.addEventListener('click',()=>flip(i));$('#grid').appendChild(b)});$('#resetMem').addEventListener('click',renderMemory)}
+ function flip(i){if(!canPick||pairState.open.includes(i))return;pairState.open.push(i);paintMemory();if(pairState.open.length===2){pairState.moves++;const[a,b]=pairState.open;if(pairState.deck[a]===pairState.deck[b]){pairState.matched.push(a,b);stars++;drawStars();pairState.open=[];$('#memmsg').textContent='¡Pareja encontrada! ¡Una estrella para ti! ⭐';$('#memmsg').className='feedback good';setTimeout(()=>{if(pairState.matched.length===pairState.deck.length){$('#play').innerHTML=`<div class="done"><div class="big">🏆</div><h2 class="prompt">¡Encontraste todas las parejas!</h2><p class="sub">Usaste tu memoria y atención. ¡Excelente!</p><button class="action" id="memagain">Jugar otra vez</button> <button class="back" id="memmap">Volver al mapa</button></div>`;$('#memagain').addEventListener('click',renderMemory);$('#memmap').addEventListener('click',home)}else paintMemory()},650)}else{canPick=false;$('#memmsg').textContent='¡Mira bien! En un momento las tarjetas se esconden.';$('#memmsg').className='feedback try';setTimeout(()=>{pairState.open=[];canPick=true;paintMemory()},900)}}else paintMemory()}
+})();
+</script>
+</body>
+</html>
