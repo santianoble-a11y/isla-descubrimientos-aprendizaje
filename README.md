@@ -2,17 +2,17 @@
 
 Juego educativo interactivo para niñas y niños de 4 a 8 años, pensado primero para celulares y tabletas.
 
-## Incluye
-- **Palabras:** vocales, sonidos, rimas y sílabas según la edad elegida.
+## Juegos
+- **Palabras:** vocales, sonidos, rimas y sílabas.
 - **Números:** conteo, sumas y restas con apoyo visual.
-- **Lógica:** patrones, secuencias y razonamiento.
-- **Memoria:** parejas con tarjetas.
-- **Detectives:** observa dibujos, encuentra objetos y cuenta.
-- **Taller de pintura:** colorea ocho láminas detalladas: jardín, pez, casa, mariposa, dinosaurio, cohete, arcoíris y tortuga; toca sus distintas partes, o dibuja libremente con el dedo; hay paleta de colores, deshacer y limpiar.
-- Instrucciones, preguntas, pistas y felicitaciones narradas en español. Los archivos de audio van incluidos y no dependen de que el dispositivo tenga una voz instalada.
-- Estrellas motivadoras, pistas, reintentos sin castigos y selector de edad.
+- **Lógica:** patrones y secuencias.
+- **Memoria:** encuentra parejas.
+- **Detectives:** observa, encuentra y cuenta objetos.
+- **Rompecabezas:** arma escenas ilustradas intercambiando piezas; cambia la dificultad con la edad.
+- **Abecedario:** toca las 27 letras del español para oír su nombre y una palabra; luego juega retos para reconocerlas.
+- **Práctica de sonidos:** escucha y repite palabras con R suave, R fuerte, RR, J, S y CH, sin micrófono ni evaluación de voz.
+- **Taller de pintura:** 12 dibujos detallados para colorear tocando sus partes, además de dibujo libre con el dedo.
 
-Los dibujos y el progreso se quedan en el dispositivo. El juego no graba ni envía la voz o las pinturas de la niña, y no pide acceso al micrófono.
+Las instrucciones, preguntas, pistas y modelos de pronunciación se narran en español con audios incluidos. No se envía la voz, las pinturas ni datos de la niña a ningún servidor.
 
-## Publicar con GitHub Pages
-El archivo principal es `index.html`; los audios incluidos son `voz.mp3` y `voz-extra.mp3`. En GitHub, abre **Settings → Pages**, elige **Deploy from a branch**, selecciona la rama `main` y la carpeta `/ (root)`, y guarda.
+La práctica oral es una actividad de juego; no diagnostica ni sustituye la orientación de una fonoaudióloga o un fonoaudiólogo.
