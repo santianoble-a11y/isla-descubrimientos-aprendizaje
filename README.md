@@ -1,18 +1,20 @@
 # La isla de los descubrimientos
 
-Juego educativo interactivo para niñas y niños de 4 a 8 años, pensado primero para celulares y tabletas.
+Juego educativo interactivo para niñas y niños de 4 a 8 años, pensado para celulares y tabletas. Todas las actividades incluyen 15 retos con dificultad progresiva, instrucciones habladas, pistas y reintentos sin castigos.
 
-## Juegos
-- **Palabras:** vocales, sonidos, rimas y sílabas.
-- **Números:** conteo, sumas y restas con apoyo visual.
-- **Lógica:** patrones y secuencias.
-- **Memoria:** encuentra parejas.
-- **Detectives:** observa, encuentra y cuenta objetos.
-- **Rompecabezas:** arma escenas ilustradas intercambiando piezas; cambia la dificultad con la edad.
-- **Abecedario:** toca las 27 letras del español para oír su nombre y una palabra; luego juega retos para reconocerlas.
-- **Práctica de sonidos:** escucha y repite palabras con R suave, R fuerte, RR, J, S y CH, sin micrófono ni evaluación de voz.
-- **Taller de pintura:** elige una familia de dibujos y luego un modelo para colorear tocando sus partes, o dibuja libremente con el dedo. Incluye dinosaurios (T-Rex, estegosaurio y cuello largo), unicornios (mágico, arcoíris o castillo), animales bebé (elefantito, cachorro de león, pingüinito y panda), animales, flores y aventuras. Las láminas tienen contornos claros y nuevos trazos de textura, naturaleza y escenario; las miniaturas permiten elegir cada modelo visualmente.
+## Islas y actividades
+- **Palabras:** vocales, sonidos, rimas, primeras letras y sílabas.
+- **Números:** conteo visual, sumas y restas.
+- **Lógica:** patrones de colores y secuencias numéricas.
+- **Memoria:** 15 niveles con más parejas de dibujos a medida que avanza.
+- **Simetría:** completa un patrón en espejo, de formas sencillas a cuadrículas más grandes y complejas.
+- **Atención:** encuentra el dibujo diferente entre grupos que aumentan gradualmente.
+- **Detectives:** observa y cuenta en los primeros retos; después encuentra el objeto diferente.
+- **Rompecabezas:** 15 modelos, con más piezas y cuadrículas que aumentan gradualmente.
+- **Abecedario:** explora las 27 letras del español y juega 15 retos de reconocimiento.
+- **Práctica de sonidos:** 15 palabras por sonido para escuchar y repetir R suave, R fuerte, RR, J, S y CH; no usa micrófono ni califica la voz.
+- **Taller de pintura:** 20 dibujos detallados agrupados por familias; se pueden completar 15 láminas distintas como retos, además de dibujo libre.
 
-Las instrucciones, preguntas, pistas y modelos de pronunciación se narran en español con audios incluidos. No se envía la voz, las pinturas ni datos de la niña a ningún servidor.
+Los audios se incluyen junto al juego para que las consignas, preguntas y palabras modelo suenen sin depender del sintetizador del dispositivo. No se envía la voz, las pinturas ni datos de la niña a ningún servidor.
 
 La práctica oral es una actividad de juego; no diagnostica ni sustituye la orientación de una fonoaudióloga o un fonoaudiólogo.
