@@ -11,7 +11,7 @@ Juego educativo interactivo para niñas y niños de 4 a 8 años, pensado para ce
 - **Atención:** encuentra el dibujo diferente entre grupos que aumentan gradualmente.
 - **Detectives:** observa y cuenta en los primeros retos; después encuentra el objeto diferente.
 - **Rompecabezas:** 15 modelos, con más piezas y cuadrículas que aumentan gradualmente.
-- **Abecedario:** explora las 27 letras del español y juega 15 retos de reconocimiento.
+- **Abecedario:** explora las 27 letras del español; al tocar cada letra se muestran sus sílabas con vocales y una palabra de ejemplo por sílaba, con narración en voz alta para escuchar la familia completa. La Q se presenta con QUE y QUI; en vocales, H, G, X y otras combinaciones especiales se aclaran sus particularidades. También incluye 15 retos de reconocimiento.
 - **Práctica de sonidos:** 15 palabras por sonido para escuchar y repetir R suave, R fuerte, RR, J, S y CH; no usa micrófono ni califica la voz.
 - **Taller de pintura:** 20 dibujos detallados agrupados por familias; se pueden completar 15 láminas distintas como retos, además de dibujo libre.
 
