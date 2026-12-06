@@ -7,7 +7,7 @@ Juego educativo interactivo para niñas y niños de 4 a 8 años, pensado para ce
 - **Números:** conteo visual, sumas y restas.
 - **Lógica:** patrones de colores y secuencias numéricas.
 - **Memoria:** 15 niveles con más parejas de dibujos a medida que avanza.
-- **Simetría:** completa un patrón en espejo, de formas sencillas a cuadrículas más grandes y complejas.
+- **Simetría:** encuentra la mitad que completa una pera, manzana, mariposa y otros dibujos; al elegir la pieza correcta, la imagen se completa y se gana una estrella. Hay 15 niveles progresivos.
 - **Atención:** encuentra el dibujo diferente entre grupos que aumentan gradualmente.
 - **Detectives:** observa y cuenta en los primeros retos; después encuentra el objeto diferente.
 - **Rompecabezas:** 15 modelos, con más piezas y cuadrículas que aumentan gradualmente.
