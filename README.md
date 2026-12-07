@@ -12,6 +12,7 @@ Juego educativo interactivo para niñas y niños de 4 a 8 años, pensado para ce
 - **Detectives:** observa y cuenta en los primeros retos; después encuentra el objeto diferente.
 - **Rompecabezas:** 15 modelos, con más piezas y cuadrículas que aumentan gradualmente.
 - **Abecedario:** explora las 27 letras del español; al tocar cada letra se muestran sus sílabas con vocales y una palabra de ejemplo por sílaba. Las sílabas se escuchan una a una y la tarjeta de la palabra hablada se ilumina para guiar la atención visual. La Q se presenta con QUE y QUI; en vocales, H, G, X y otras combinaciones especiales se aclaran sus particularidades. También incluye 15 retos de reconocimiento.
+- **Inglés:** cuatro subislas (abecedario A–Z, diez colores, doce animales y quince cosas del hogar). Cada ficha muestra una ilustración, el nombre en español y en inglés, una guía de pronunciación aproximada para hispanohablantes y audio con el término en inglés seguido de su significado; la ficha se resalta al pronunciar la palabra inglesa.
 - **Práctica de sonidos:** 15 palabras por sonido para escuchar y repetir R suave, R fuerte, RR, J, S y CH; no usa micrófono ni califica la voz.
 - **Taller de pintura:** 20 dibujos detallados agrupados por familias; se pueden completar 15 láminas distintas como retos, además de dibujo libre.
 
